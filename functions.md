@@ -50,4 +50,4 @@ We will add more features for VirgoScript<br>
 This program is <b>supported by the Virgo Discord Bot Engine</b><br>
 ### Warnings
 For the generator to work, all fields must be filled. In case you want to leave an empty field you have to put `" ",`<br>
-Please do not insert the `` '' character in the messages as the Generator may break<br>
+Please do not insert the `''` character in the messages as the Generator may break<br>
